@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEBOUND — chart the drowned tower with a deck of currents</title>
+<meta name="description" content="A roguelike deckbuilder: 48 cards, 15 relics, 18 foes, 3 act bosses, 8 events, 3 tides + endless. The tide rises and falls each turn and changes what every card costs and does.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- TIDEBOUND: the last cartographer of a sunken city charts a drowned tower
+     with a deck of tide-charts. One mechanic, readable in one frame: the tide
+     (Low / Rising / High / Ebbing) advances every turn and changes card costs
+     and effects, while every enemy telegraphs its exact intent. -->
+<div id="stage">
+  <canvas id="sea" width="1280" height="720"></canvas>
+  <div id="app"></div>
+  <div id="floaters"></div>
+  <div id="overlay" class="hidden"></div>
+</div>
+<script src="src/rng.js"></script>
+<script src="src/cards.js"></script>
+<script src="src/foes.js"></script>
+<script src="src/relics-events.js"></script>
+<script src="src/map.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/particles.js"></script>
+<script src="src/combat.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

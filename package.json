@@ -1,0 +1,1 @@
+{"description":"TIDEBOUND — chart the drowned tower with a deck of currents: 48 cards, 15 relics, 18 foes, 3 act bosses, 8 events, 3 tides + endless.","license":"MIT","name":"tidebound","private":true,"scripts":{"hand-in":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
